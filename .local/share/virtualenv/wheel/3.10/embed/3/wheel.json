@@ -1,0 +1,19 @@
+{
+  "completed": "2026-05-12T07:54:15.241859Z",
+  "periodic": true,
+  "started": "2026-05-12T07:54:08.231974Z",
+  "versions": [
+    {
+      "filename": "wheel-0.47.0-py3-none-any.whl",
+      "found_date": "2026-05-12T07:54:08.618971Z",
+      "release_date": "2026-04-22T15:51:26.000000Z",
+      "source": "periodic"
+    },
+    {
+      "filename": "wheel-0.46.3-py3-none-any.whl",
+      "found_date": "2026-05-12T07:54:12.352454Z",
+      "release_date": "2026-01-22T12:39:48.000000Z",
+      "source": "periodic"
+    }
+  ]
+}

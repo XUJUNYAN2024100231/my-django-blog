@@ -1,0 +1,25 @@
+{
+  "completed": "2026-05-12T07:54:18.102221Z",
+  "periodic": true,
+  "started": "2026-05-12T07:54:08.232550Z",
+  "versions": [
+    {
+      "filename": "pip-26.1.1-py3-none-any.whl",
+      "found_date": "2026-05-12T07:54:08.630835Z",
+      "release_date": "2026-05-04T19:02:18.000000Z",
+      "source": "periodic"
+    },
+    {
+      "filename": "pip-26.1-py3-none-any.whl",
+      "found_date": "2026-05-12T07:54:12.353234Z",
+      "release_date": "2026-04-26T21:00:03.000000Z",
+      "source": "periodic"
+    },
+    {
+      "filename": "pip-26.0.1-py3-none-any.whl",
+      "found_date": "2026-05-12T07:54:15.425134Z",
+      "release_date": "2026-02-05T02:20:16.000000Z",
+      "source": "periodic"
+    }
+  ]
+}
